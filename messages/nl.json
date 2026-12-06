@@ -37,30 +37,40 @@
     "menu": "Menu",
     "language": "Taal",
     "switchTo": "English",
-    "switchToShort": "EN"
+    "switchToShort": "EN",
+    "close": "Sluiten",
+    "loading": "Huurbaken wordt geladen",
+    "homeShort": "Home",
+    "main": "Hoofdnavigatie"
   },
   "hero": {
     "title": "Verkoop uw verhuurde woning. De huurders blijven gewoon wonen.",
     "lead": "Huurbaken koopt verhuurde appartementen en huurpanden in Duitsland rechtstreeks van de eigenaar. Geen leegstand afdwingen, geen kijkers bij uw huurders over de vloer, geen makelaar tussen u en de koper.",
     "secondary": "Zo werkt het",
-    "panel": {
-      "label": "Hoeveel woningen heeft het pand?",
-      "decrease": "Eén woning minder",
-      "increase": "Eén woning meer",
-      "one": "1 woning",
-      "many": "{n} woningen",
-      "max": "{n} of meer woningen",
-      "aria": "Belbord met {n} bellen",
-      "cta": "Verder met uw aanvraag",
-      "caption": "Eén bel per woning, zoals naast de voordeur van elk Duits huurpand.",
-      "names": ["Becker", "Yılmaz", "Schröder", "Nowak", "Hoffmann", "Krause", "Lange", "Petrović", "Vogel", "Kaya", "Brandt", "Richter", "Wolff", "Kowalski", "Sommer", "Haas", "Arslan", "Frank", "Berger", "Lorenz"]
-    }
+    "scroll": "Scroll",
+    "card": "Gratis en vrijblijvend",
+    "points": [
+      "Geen makelaar ertussen",
+      "Uw huurders blijven wonen",
+      "Een schriftelijk, vrijblijvend bod"
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Verhuurd vastgoed in heel Duitsland",
+    "caption": "Appartementen, hele huurpanden en portefeuilles: wij kopen ze met de huurders erin."
   },
   "intro": {
     "title": "Wat Huurbaken doet",
     "body": "Wij kopen verhuurde woningen en woongebouwen in Duitsland, inclusief de lopende huurcontracten. U verkoopt rechtstreeks aan ons, zonder makelaar en zonder dat uw huurders hoeven te vertrekken.",
     "audienceTitle": "Voor wie",
-    "audience": ["Particuliere verhuurders", "Eigenaren van één verhuurd appartement", "Eigenaren van een heel huurpand", "Erfgenamen", "Beleggers die willen afbouwen"]
+    "audience": [
+      "Particuliere verhuurders",
+      "Eigenaren van één verhuurd appartement",
+      "Eigenaren van een heel huurpand",
+      "Erfgenamen",
+      "Beleggers die willen afbouwen"
+    ],
+    "statement": "Wij kopen verhuurde woningen {canal} en complete huurpanden in heel Duitsland, {facade} inclusief de huurcontracten. U verkoopt rechtstreeks aan ons, zonder makelaar, {door} en uw huurders blijven gewoon wonen."
   },
   "types": {
     "title": "Wat wij kopen",
@@ -91,7 +101,36 @@
         "title": "Overig verhuurd woonvastgoed",
         "text": "Iets anders dat verhuurd wordt om in te wonen. Vertel ons wat u heeft."
       }
-    }
+    },
+    "start": "bod aanvragen voor dit type",
+    "front": "Verhuurd vastgoed, in elke vorm.",
+    "hint": "Scroll om te openen",
+    "groups": [
+      {
+        "title": "Eén woning",
+        "text": "Eén verhuurd appartement, ook als u het geërfd heeft.",
+        "keys": [
+          "apartment",
+          "inherited"
+        ]
+      },
+      {
+        "title": "Een heel pand",
+        "text": "Meergezinswoningen, ook als het dak, de leidingen of de gevel aandacht nodig hebben.",
+        "keys": [
+          "multifamily",
+          "renovation"
+        ]
+      },
+      {
+        "title": "Meerdere tegelijk",
+        "text": "Portefeuilles verspreid over steden, en ander verhuurd woonvastgoed.",
+        "keys": [
+          "portfolio",
+          "other"
+        ]
+      }
+    ]
   },
   "problem": {
     "title": "Waarom een verhuurde woning lastig te verkopen is",
@@ -99,24 +138,49 @@
     "items": [
       {
         "title": "Kopers willen leegstand",
-        "text": "Veel kopers willen er zelf gaan wonen. Een woning met huurder trekt minder kopers en brengt vaak minder op."
+        "text": "Veel kopers willen er zelf gaan wonen. Een woning met huurder trekt minder kopers en brengt vaak minder op.",
+        "tags": [
+          "Minder kopers",
+          "Lagere prijs",
+          "Eigen bewoning",
+          "Eerst leegstand"
+        ]
       },
       {
         "title": "Bezichtigingen belasten uw huurders",
-        "text": "Steeds weer vreemden binnenlaten. Dat schaadt de verhouding die u met uw huurders heeft opgebouwd."
+        "text": "Steeds weer vreemden binnenlaten. Dat schaadt de verhouding die u met uw huurders heeft opgebouwd.",
+        "tags": [
+          "Vreemden aan de deur",
+          "Bezichtiging na bezichtiging",
+          "Verstoorde verhouding",
+          "Minder privacy"
+        ]
       },
       {
         "title": "Er staat een makelaar tussen",
-        "text": "Courtage, wachttijd en een makelaar die vooral gewend is aan lege woningen."
+        "text": "Courtage, wachttijd en een makelaar die vooral gewend is aan lege woningen.",
+        "tags": [
+          "Courtage",
+          "Wachten",
+          "Een tussenpersoon",
+          "Gewend aan lege woningen"
+        ]
       },
       {
         "title": "U weet lang niet waar u staat",
-        "text": "Maanden tussen de eerste bezichtiging en de notaris, en tot het laatste moment kan een koper afhaken."
+        "text": "Maanden tussen de eerste bezichtiging en de notaris, en tot het laatste moment kan een koper afhaken.",
+        "tags": [
+          "Maanden onzekerheid",
+          "Koper kan afhaken",
+          "Geen vaste datum",
+          "Verrassingen op het laatst"
+        ]
       }
     ]
   },
   "approach": {
     "title": "Hoe Huurbaken het aanpakt",
+    "lead": "Vier beloften die elke aankoop bepalen.",
     "items": [
       {
         "title": "Wij kopen met de huurders erin",
@@ -138,22 +202,29 @@
   },
   "process": {
     "title": "In vier stappen",
+    "lead": "Van het eerste formulier tot de notaris. U beslist bij elke stap of u verdergaat.",
+    "stepLabel": "Stap",
+    "start": "Begin met stap 1",
     "steps": [
       {
         "title": "U vertelt ons over het pand",
-        "text": "Via het formulier, in een paar minuten."
+        "text": "Via het formulier, in een paar minuten.",
+        "actor": "U"
       },
       {
         "title": "Wij beoordelen het",
-        "text": "We bekijken uw gegevens en nemen contact met u op."
+        "text": "We bekijken uw gegevens en nemen contact met u op.",
+        "actor": "Huurbaken"
       },
       {
         "title": "Mogelijk een bod",
-        "text": "Past het pand bij ons, dan ontvangt u een schriftelijk en vrijblijvend bod."
+        "text": "Past het pand bij ons, dan ontvangt u een schriftelijk en vrijblijvend bod.",
+        "actor": "Huurbaken"
       },
       {
         "title": "Notaris",
-        "text": "Alleen als u en wij het eens zijn, wordt de koop bij de notaris vastgelegd."
+        "text": "Alleen als u en wij het eens zijn, wordt de koop bij de notaris vastgelegd.",
+        "actor": "U, wij en de notaris"
       }
     ],
     "more": "Meer over onze werkwijze"
@@ -181,6 +252,48 @@
       {
         "title": "Notaris, alleen als beide partijen akkoord zijn",
         "text": "Pas als u en wij het eens zijn, wordt de koop vastgelegd bij een Duitse notaris, zoals de wet voorschrijft. De huurcontracten gaan daarbij over op de koper."
+      }
+    ]
+  },
+  "testimonials": {
+    "placeholder": true,
+    "title": "Geloof ons niet op ons woord",
+    "lead": "Eigenaren die verkochten terwijl hun huurders bleven wonen.",
+    "items": [
+      {
+        "quote": "Mijn huurster woont er al elf jaar. Verkopen zonder haar te laten vertrekken vond ik belangrijker dan de laatste euro.",
+        "name": "Naam klant",
+        "role": "Verkocht een appartement"
+      },
+      {
+        "quote": "Eén aanspreekpunt van het eerste gesprek tot de notaris. Geen makelaar, geen verrassingen.",
+        "name": "Naam klant",
+        "role": "Verkocht een huurpand"
+      },
+      {
+        "quote": "Ik erfde een verhuurde woning vanuit het buitenland. Elke stap werd in gewone taal uitgelegd.",
+        "name": "Naam klant",
+        "role": "Verkocht een geërfde woning"
+      },
+      {
+        "quote": "Geen kijkers bij mijn huurders over de vloer. Ze kwamen één keer langs, op afspraak.",
+        "name": "Naam klant",
+        "role": "Verkocht een meergezinswoning"
+      },
+      {
+        "quote": "Het bod kwam schriftelijk, met uitleg waarop het gebaseerd was. Dat maakte de beslissing makkelijk.",
+        "name": "Naam klant",
+        "role": "Verkocht een portefeuille"
+      },
+      {
+        "quote": "Ik hoorde eerlijk wanneer ze op een van mijn woningen geen bod konden doen.",
+        "name": "Naam klant",
+        "role": "Verkocht twee appartementen"
+      },
+      {
+        "quote": "De huurders merkten bijna niets, behalve de naam op het huuroverzicht.",
+        "name": "Naam klant",
+        "role": "Verkocht een appartement"
       }
     ]
   },
@@ -266,10 +379,16 @@
   },
   "request": {
     "title": "Bod aanvragen",
-    "lead": "Drie korte stappen. Daarna nemen wij persoonlijk contact met u op. Vrijblijvend en kosteloos."
+    "lead": "Drie korte stappen. Daarna nemen wij persoonlijk contact met u op. Vrijblijvend en kosteloos.",
+    "nextTitle": "Wat er daarna gebeurt",
+    "here": "U bent hier"
   },
   "form": {
-    "steps": ["Pand", "Situatie", "Contact"],
+    "steps": [
+      "Pand",
+      "Situatie",
+      "Contact"
+    ],
     "stepOf": "Stap {current} van {total}",
     "back": "Vorige",
     "next": "Volgende",
@@ -354,31 +473,46 @@
     "sections": [
       {
         "title": "Wie verantwoordelijk is",
-        "body": ["Huurbaken, [Rechtsvorm volgt], [Adres volgt]. Contact over privacy: [E-mailadres volgt]."]
+        "body": [
+          "Huurbaken, [Rechtsvorm volgt], [Adres volgt]. Contact over privacy: [E-mailadres volgt]."
+        ]
       },
       {
         "title": "Welke gegevens wij verzamelen",
-        "body": ["Via het aanvraagformulier: uw naam, e-mailadres, eventueel uw telefoonnummer, de manier waarop u benaderd wilt worden, en de gegevens over het pand en uw situatie die u zelf invult.", "Onze hostingpartij verwerkt daarnaast technische gegevens zoals uw IP-adres, om de website te kunnen leveren en te beveiligen."]
+        "body": [
+          "Via het aanvraagformulier: uw naam, e-mailadres, eventueel uw telefoonnummer, de manier waarop u benaderd wilt worden, en de gegevens over het pand en uw situatie die u zelf invult.",
+          "Onze hostingpartij verwerkt daarnaast technische gegevens zoals uw IP-adres, om de website te kunnen leveren en te beveiligen."
+        ]
       },
       {
         "title": "Waarom",
-        "body": ["Om uw aanvraag te beoordelen en contact met u op te nemen. De grondslag is uw toestemming en het nemen van stappen op uw verzoek voordat er een overeenkomst wordt gesloten (artikel 6, lid 1, onder a en b AVG)."]
+        "body": [
+          "Om uw aanvraag te beoordelen en contact met u op te nemen. De grondslag is uw toestemming en het nemen van stappen op uw verzoek voordat er een overeenkomst wordt gesloten (artikel 6, lid 1, onder a en b AVG)."
+        ]
       },
       {
         "title": "Hoe lang wij ze bewaren",
-        "body": ["Komt het niet tot een verkoop, dan verwijderen wij uw gegevens uiterlijk twaalf maanden na het laatste contact. Komt het wel tot een verkoop, dan bewaren wij ze zolang wettelijke bewaarplichten dat vereisen."]
+        "body": [
+          "Komt het niet tot een verkoop, dan verwijderen wij uw gegevens uiterlijk twaalf maanden na het laatste contact. Komt het wel tot een verkoop, dan bewaren wij ze zolang wettelijke bewaarplichten dat vereisen."
+        ]
       },
       {
         "title": "Wie ze ziet",
-        "body": ["Alleen de mensen bij Huurbaken die uw aanvraag behandelen. Voor het versturen van e-mail gebruiken wij Resend; de website wordt gehost door Vercel. Beide verwerken gegevens in onze opdracht. Wij verkopen uw gegevens niet."]
+        "body": [
+          "Alleen de mensen bij Huurbaken die uw aanvraag behandelen. Voor het versturen van e-mail gebruiken wij Resend; de website wordt gehost door Vercel. Beide verwerken gegevens in onze opdracht. Wij verkopen uw gegevens niet."
+        ]
       },
       {
         "title": "Cookies en opslag in uw browser",
-        "body": ["Deze website plaatst geen tracking- of advertentiecookies. Tijdens het invullen bewaart uw browser de formuliergegevens tijdelijk (sessionStorage), zodat u niets kwijtraakt als u een stap teruggaat. Die gegevens verdwijnen zodra u het tabblad sluit of de aanvraag verstuurt."]
+        "body": [
+          "Deze website plaatst geen tracking- of advertentiecookies. Tijdens het invullen bewaart uw browser de formuliergegevens tijdelijk (sessionStorage), zodat u niets kwijtraakt als u een stap teruggaat. Die gegevens verdwijnen zodra u het tabblad sluit of de aanvraag verstuurt."
+        ]
       },
       {
         "title": "Uw rechten",
-        "body": ["U kunt ons vragen uw gegevens in te zien, te corrigeren of te verwijderen, en u kunt uw toestemming altijd intrekken. Daarnaast kunt u een klacht indienen bij een toezichthouder voor gegevensbescherming."]
+        "body": [
+          "U kunt ons vragen uw gegevens in te zien, te corrigeren of te verwijderen, en u kunt uw toestemming altijd intrekken. Daarnaast kunt u een klacht indienen bij een toezichthouder voor gegevensbescherming."
+        ]
       }
     ]
   },
@@ -396,5 +530,9 @@
     "title": "Deze pagina bestaat niet",
     "body": "Misschien is de link verouderd of zit er een typfout in.",
     "link": "Naar de homepage"
+  },
+  "imageAlt": {
+    "howItWorks": "Trappenhuis in een oud huurpand",
+    "about": "Groot woongebouw tegen een blauwe lucht"
   }
 }

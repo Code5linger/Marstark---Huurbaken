@@ -1,60 +1,41 @@
-import Link from "next/link";
 import { getDictionary, href, type Locale } from "@/lib/i18n";
-import { Logo } from "./Logo";
-import { LanguageSwitch } from "./LanguageSwitch";
+import { HeaderBar, type MenuLink } from "./HeaderBar";
 
 export function Header({ locale }: { locale: Locale }) {
-  const t = getDictionary(locale).nav;
-  const links = [
-    { href: href(locale, "howItWorks"), label: t.howItWorks },
-    { href: href(locale, "propertyTypes"), label: t.propertyTypes },
-    { href: href(locale, "about"), label: t.about },
+  const dict = getDictionary(locale);
+  const t = dict.nav;
+  const f = dict.footer;
+  const links: MenuLink[] = [
+    { href: href(locale, "home"), label: t.homeShort, image: "/media/canal.jpg" },
+    { href: href(locale, "howItWorks"), label: t.howItWorks, image: "/media/stairwell.jpg" },
+    { href: href(locale, "propertyTypes"), label: t.propertyTypes, image: "/media/facade-rows.jpg" },
+    { href: href(locale, "about"), label: t.about, image: "/media/block.jpg" },
+    { href: href(locale, "request"), label: t.cta, image: "/media/front-door.jpg" },
   ];
   return (
-    <header className="relative z-20 border-b border-rule/70 bg-putz">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:bg-emaille focus:px-3 focus:py-2">
-        {t.skip}
-      </a>
-      <div className="shell flex h-18 items-center justify-between gap-4">
-        <Link href={href(locale, "home")} aria-label={t.home} className="min-w-0 shrink">
-          <Logo />
-        </Link>
-
-        <nav aria-label="Main" className="hidden items-center gap-7 lg:flex">
-          {links.map((l) => (
-            <Link key={l.href} href={l.href} className="text-[0.95rem] hover:underline hover:underline-offset-4">
-              {l.label}
-            </Link>
-          ))}
-        </nav>
-
-        <div className="flex items-center gap-3 sm:gap-5">
-          <LanguageSwitch locale={locale} label={t.switchTo} short={t.switchToShort} groupLabel={t.language} />
-          <Link href={href(locale, "request")} className="btn btn-primary hidden min-h-11 px-4 py-2 sm:inline-flex">
-            {t.cta}
-          </Link>
-          <details className="group relative lg:hidden">
-            <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 px-1 text-[0.95rem] font-semibold [&::-webkit-details-marker]:hidden">
-              <span aria-hidden="true" className="flex w-5 flex-col gap-[5px]">
-                <span className="h-[1.5px] bg-current" />
-                <span className="h-[1.5px] bg-current" />
-                <span className="h-[1.5px] bg-current" />
-              </span>
-              <span className="sr-only sm:not-sr-only">{t.menu}</span>
-            </summary>
-            <nav aria-label="Mobile" className="absolute right-0 top-full mt-2 w-64 border border-rule bg-emaille p-2 shadow-[0_12px_30px_-12px_rgb(0_0_0/0.35)]">
-              {links.map((l) => (
-                <Link key={l.href} href={l.href} className="block px-3 py-3 hover:bg-putz">
-                  {l.label}
-                </Link>
-              ))}
-              <Link href={href(locale, "request")} className="btn btn-primary mt-2 w-full">
-                {t.cta}
-              </Link>
-            </nav>
-          </details>
-        </div>
-      </div>
-    </header>
+    <HeaderBar
+      locale={locale}
+      links={links}
+      inline={links.slice(1, 4)}
+      t={{
+        skip: t.skip,
+        home: t.home,
+        main: t.main,
+        menu: t.menu,
+        close: t.close,
+        cta: t.cta,
+        switchTo: t.switchTo,
+        switchToShort: t.switchToShort,
+        language: t.language,
+        contact: f.contact,
+        privacy: t.privacy,
+        privacyHref: href(locale, "privacy"),
+        ctaHref: href(locale, "request"),
+        homeHref: href(locale, "home"),
+        phone: f.phone,
+        email: f.email,
+        address: f.address,
+      }}
+    />
   );
 }

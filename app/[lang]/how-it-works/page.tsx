@@ -13,7 +13,7 @@ export default async function HowItWorks({ params }: PageProps<"/[lang]/how-it-w
   const t = getDictionary(locale).howItWorks;
   return (
     <>
-      <PageHeader title={t.title} lead={t.lead} />
+      <PageHeader title={t.title} lead={t.lead} image={{ src: "/media/stairwell.jpg", alt: getDictionary(locale).imageAlt.howItWorks }} />
       <Steps steps={t.steps} />
       <Tenants locale={locale} />
       <FinalCta locale={locale} />

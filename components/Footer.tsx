@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getDictionary, href, type Locale } from "@/lib/i18n";
-import { LogoMark } from "./Logo";
+import { Logo } from "./Logo";
 
 export function Footer({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -14,21 +14,18 @@ export function Footer({ locale }: { locale: Locale }) {
     { href: href(locale, "privacy"), label: n.privacy },
   ];
   return (
-    <footer className="bg-tinte text-emaille/85">
+    <footer data-dark data-cta-zone className="bg-tinte text-emaille/85">
       <div className="shell grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="max-w-sm">
-          <div className="flex items-center gap-2.5 text-emaille">
-            <LogoMark className="h-8 w-8" />
-            <span className="font-serif text-2xl font-medium">huurbaken</span>
-          </div>
+          <Logo light className="h-8" title="Huurbaken" />
           <p className="mt-4 text-[0.95rem]">{t.tagline}</p>
         </div>
         <div>
           <h2 className="font-sans text-sm font-semibold text-emaille">{t.pages}</h2>
-          <ul className="mt-3 space-y-2 text-[0.95rem]">
+          <ul className="mt-2 text-[0.95rem]">
             {links.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="hover:text-emaille hover:underline hover:underline-offset-4">
+                <Link href={l.href} className="inline-block py-1.5 hover:text-emaille hover:underline hover:underline-offset-4">
                   {l.label}
                 </Link>
               </li>
@@ -37,7 +34,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
         <div>
           <h2 className="font-sans text-sm font-semibold text-emaille">{t.contact}</h2>
-          <ul className="mt-3 space-y-2 text-[0.95rem]">
+          <ul className="mt-3.5 space-y-3 text-[0.95rem]">
             <li>{t.address}</li>
             <li>{t.phone}</li>
             <li>{t.email}</li>

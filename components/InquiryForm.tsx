@@ -32,6 +32,7 @@ type Props = {
   privacyHref: string;
   homeHref: string;
   initialUnits?: string;
+  initialType?: string;
 };
 
 type Stored = { values: InquiryValues; step: number; startedAt: number };
@@ -45,8 +46,8 @@ function readStored(): Stored | null {
   }
 }
 
-export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, initialUnits }: Props) {
-  const [values, setValues] = useState<InquiryValues>(() => ({ ...emptyValues, units: initialUnits ?? "" }));
+export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, initialUnits, initialType }: Props) {
+  const [values, setValues] = useState<InquiryValues>(() => ({ ...emptyValues, units: initialUnits ?? "", propertyType: initialType ?? "" }));
   const [step, setStep] = useState(0);
   const [errors, setErrors] = useState<FieldErrors>({});
   const [status, setStatus] = useState<Status>({ kind: "editing" });
@@ -62,11 +63,16 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
     startedAt.current = stored?.startedAt ?? Date.now();
     if (stored) {
       // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from sessionStorage after hydration
-      setValues({ ...emptyValues, ...stored.values, ...(initialUnits ? { units: initialUnits } : {}) });
+      setValues({
+        ...emptyValues,
+        ...stored.values,
+        ...(initialUnits ? { units: initialUnits } : {}),
+        ...(initialType ? { propertyType: initialType } : {}),
+      });
       setStep(Math.min(Math.max(stored.step, 0), 2));
     }
     setHydrated(true);
-  }, [initialUnits]);
+  }, [initialUnits, initialType]);
 
   useEffect(() => {
     if (!hydrated || status.kind === "success") return;
@@ -148,7 +154,7 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
   if (status.kind === "success") {
     const demo = status.mode === "demo";
     return (
-      <div className="border-t-4 border-sockel bg-emaille p-6 sm:p-10" role="status">
+      <div className="-mx-5 border-t-4 border-sockel bg-emaille p-5 sm:mx-0 sm:p-10" role="status">
         <h2 ref={headingRef} tabIndex={-1} className="text-3xl outline-none sm:text-4xl">
           {demo ? t.success.demoTitle : t.success.title}
         </h2>
@@ -181,7 +187,7 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
         if (step < 2) next();
         else void submit();
       }}
-      className="bg-emaille p-5 sm:p-8 md:p-10"
+      className="-mx-5 bg-emaille p-5 sm:mx-0 sm:p-8 md:p-10"
     >
       {/* Progress */}
       <div>
@@ -211,7 +217,7 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
           <>
             <Field id="propertyType" label={t.fields.propertyType} error={errorText("propertyType")}>
               {(props) => (
-                <select {...props} value={values.propertyType} onChange={(e) => set("propertyType", e.target.value)} className={inputClass(props)}>
+                <select {...props} value={values.propertyType} onChange={(e) => set("propertyType", e.target.value)} className={`select ${inputClass(props)}`}>
                   <option value="">{t.choose}</option>
                   {propertyTypes.map((k) => (
                     <option key={k} value={k}>
@@ -226,15 +232,15 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
                 <input {...props} type="text" autoComplete="address-level2" value={values.location} onChange={(e) => set("location", e.target.value)} className={inputClass(props)} />
               )}
             </Field>
-            <div className="grid gap-6 sm:grid-cols-2">
-              <Field id="units" label={t.fields.units} error={errorText("units")}>
+            <div className={pairClass}>
+              <Field id="units" pair label={t.fields.units} error={errorText("units")}>
                 {(props) => (
-                  <input {...props} type="text" inputMode="numeric" value={values.units} onChange={(e) => set("units", e.target.value.replace(/\D/g, ""))} className={inputClass(props)} />
+                  <input {...props} type="text" inputMode="numeric" maxLength={4} value={values.units} onChange={(e) => set("units", e.target.value.replace(/\D/g, ""))} className={inputClass(props)} />
                 )}
               </Field>
-              <Field id="area" label={t.fields.area} optional={t.optional} error={errorText("area")}>
+              <Field id="area" pair label={t.fields.area} optional={t.optional} error={errorText("area")}>
                 {(props) => (
-                  <input {...props} type="text" inputMode="numeric" value={values.area} onChange={(e) => set("area", e.target.value.replace(/\D/g, ""))} className={inputClass(props)} />
+                  <input {...props} type="text" inputMode="numeric" maxLength={6} value={values.area} onChange={(e) => set("area", e.target.value.replace(/\D/g, ""))} className={inputClass(props)} />
                 )}
               </Field>
             </div>
@@ -256,13 +262,24 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
         {step === 2 ? (
           <>
             <Field id="name" label={t.fields.name} error={errorText("name")}>
-              {(props) => <input {...props} type="text" autoComplete="name" value={values.name} onChange={(e) => set("name", e.target.value)} className={inputClass(props)} />}
+              {(props) => <input {...props} type="text" autoComplete="name" autoCapitalize="words" value={values.name} onChange={(e) => set("name", e.target.value)} className={inputClass(props)} />}
             </Field>
-            <div className="grid gap-6 sm:grid-cols-2">
-              <Field id="email" label={t.fields.email} error={errorText("email")}>
-                {(props) => <input {...props} type="email" autoComplete="email" value={values.email} onChange={(e) => set("email", e.target.value)} className={inputClass(props)} />}
+            <div className={pairClass}>
+              <Field id="email" pair label={t.fields.email} error={errorText("email")}>
+                {(props) => (
+                  <input
+                    {...props}
+                    type="email"
+                    autoComplete="email"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    value={values.email}
+                    onChange={(e) => set("email", e.target.value)}
+                    className={inputClass(props)}
+                  />
+                )}
               </Field>
-              <Field id="phone" label={t.fields.phone} optional={values.contactMethod === "phone" ? undefined : t.optional} error={errorText("phone")}>
+              <Field id="phone" pair label={t.fields.phone} optional={values.contactMethod === "phone" ? undefined : t.optional} error={errorText("phone")}>
                 {(props) => <input {...props} type="tel" autoComplete="tel" value={values.phone} onChange={(e) => set("phone", e.target.value)} className={inputClass(props)} />}
               </Field>
             </div>
@@ -276,7 +293,7 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
                   onChange={(e) => set("consent", e.target.checked)}
                   aria-invalid={errors.consent ? true : undefined}
                   aria-describedby={errors.consent ? "consent-error" : undefined}
-                  className="mt-1 h-5 w-5 flex-none accent-sockel"
+                  className="mt-1 h-5 w-5 flex-none accent-sockel aria-invalid:outline-2 aria-invalid:outline-offset-2 aria-invalid:outline-linoleum"
                 />
                 <span className="text-[0.95rem]">
                   {t.fields.consentBefore}
@@ -332,7 +349,15 @@ export function InquiryForm({ locale, t, typeLabels, privacyHref, homeHref, init
           <span />
         )}
         <button type="submit" className="btn btn-primary" disabled={submitting} aria-busy={submitting}>
-          {step < 2 ? t.next : submitting ? t.submitting : t.submit}
+          {step < 2 ? (
+            <>
+              <span>{t.next}</span> <span aria-hidden="true">→</span>
+            </>
+          ) : submitting ? (
+            t.submitting
+          ) : (
+            t.submit
+          )}
         </button>
       </div>
     </form>
@@ -347,11 +372,23 @@ type ControlProps = {
   "aria-describedby"?: string;
 };
 
+/**
+ * Invalid fields stay red while focused, so the field the error summary sends you to
+ * still reads as the one to fix. The extra inset line avoids a 1px layout jump.
+ */
 function inputClass(props: ControlProps) {
-  return `block w-full min-h-12 rounded-[2px] border bg-white px-3 py-2.5 text-base ${
-    props["aria-invalid"] ? "border-linoleum border-2" : "border-tinte/40"
-  } focus:border-sockel focus:outline-2 focus:outline-sockel`;
+  return `block w-full min-h-12 rounded-[2px] border bg-white px-3 py-2.5 text-base focus:outline-2 focus:outline-offset-2 ${
+    props["aria-invalid"]
+      ? "border-linoleum shadow-[inset_0_0_0_1px_var(--color-linoleum)] focus:outline-linoleum"
+      : "border-tinte/40 focus:border-sockel focus:outline-sockel"
+  }`;
 }
+
+/**
+ * Two fields side by side share rows (subgrid), so their inputs line up even when one
+ * label wraps to two lines. On phones they stack.
+ */
+const pairClass = "grid gap-x-6 sm:grid-cols-2 [&>*+*]:max-sm:mt-6";
 
 function Field({
   id,
@@ -359,6 +396,7 @@ function Field({
   hint,
   optional,
   error,
+  pair = false,
   children,
 }: {
   id: keyof InquiryValues;
@@ -366,25 +404,30 @@ function Field({
   hint?: string;
   optional?: string;
   error?: string;
+  pair?: boolean;
   children: (props: ControlProps) => ReactNode;
 }) {
   const describedBy = [hint ? `${id}-hint` : null, error ? `${id}-error` : null].filter(Boolean).join(" ") || undefined;
   return (
-    <div>
-      <label htmlFor={id} className="block font-semibold">
-        {label}
-        {optional ? <span className="ml-2 text-sm font-normal text-tinte-soft">({optional})</span> : null}
-      </label>
-      {hint ? (
-        <p id={`${id}-hint`} className="mt-0.5 text-sm text-tinte-soft">
-          {hint}
-        </p>
-      ) : null}
+    <div className={pair ? "row-span-3 grid grid-rows-subgrid" : undefined}>
+      <div className={pair ? "self-end" : undefined}>
+        <label htmlFor={id} className="block font-semibold">
+          {label}
+          {optional ? <span className="ml-2 text-sm font-normal text-tinte-soft">({optional})</span> : null}
+        </label>
+        {hint ? (
+          <p id={`${id}-hint`} className="mt-0.5 text-sm text-tinte-soft">
+            {hint}
+          </p>
+        ) : null}
+      </div>
       <div className="mt-2">{children({ id, name: id, "data-field": id, "aria-invalid": error ? true : undefined, "aria-describedby": describedBy })}</div>
       {error ? (
         <p id={`${id}-error`} className="mt-2 text-[0.95rem] font-semibold text-linoleum">
           {error}
         </p>
+      ) : pair ? (
+        <span />
       ) : null}
     </div>
   );

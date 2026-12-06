@@ -14,9 +14,9 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
   const t = getDictionary(locale).about;
   return (
     <>
-      <PageHeader title={t.title} lead={t.lead} />
+      <PageHeader title={t.title} lead={t.lead} image={{ src: "/media/block.jpg", alt: getDictionary(locale).imageAlt.about }} />
       <div className="shell grid gap-12 pb-20 pt-8 lg:grid-cols-[1.5fr_1fr] lg:gap-16">
-        <ul className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
+        <ul data-reveal-stagger className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
           {t.principles.map((p) => (
             <li key={p.title} className="border-t border-tinte/60 pt-4">
               <h2 className="text-2xl">{p.title}</h2>
@@ -24,7 +24,7 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
             </li>
           ))}
         </ul>
-        <aside className="self-start space-y-8 bg-emaille p-6 sm:p-8">
+        <aside data-reveal className="self-start space-y-8 rounded-2xl bg-emaille p-6 sm:p-8">
           <div>
             <LogoMark className="h-12 w-12" />
             <h2 className="mt-4 text-2xl">{t.name}</h2>

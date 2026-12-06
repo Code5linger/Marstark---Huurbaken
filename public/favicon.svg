@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <path d="M2 31V13.2L16 1.5l14 11.7V31z" fill="#2d4852"/>
-  <circle cx="16" cy="15" r="6" fill="#b48a3c"/>
-  <circle cx="16" cy="15" r="2.4" fill="#f8f6f0"/>
+  <style>.s{fill:#2d4852}@media (prefers-color-scheme:dark){.s{fill:#f8f6f0}}</style>
+  <defs><linearGradient id="hb-g" x1="10" y1="4" x2="29" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c8963f"/><stop offset="1" stop-color="#9e3f2c"/></linearGradient></defs>
+  <path class="s" d="M2 31V3a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 1 10 3v28z"/>
+  <path d="M10 11.2l8.4-7.1a1.5 1.5 0 0 1 1.9 0l9.2 7.8a1.5 1.5 0 0 1 .5 1.1V31h-8V16.6l-2.6-2.2L10 21z" fill="url(#hb-g)"/>
+  <circle cx="17" cy="26" r="3" fill="#c8963f"/>
 </svg>

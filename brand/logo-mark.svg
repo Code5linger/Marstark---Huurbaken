@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" role="img" aria-label="Huurbaken">
   <title>Huurbaken</title>
-  <path d="M3 30V13.6L16 2.5l13 11.1V30z" fill="#2d4852"/>
-  <path d="M16 14.5 0 10.6v7.8zM16 14.5l16-3.9v7.8z" fill="#b48a3c" opacity="0.55"/>
-  <circle cx="16" cy="14.5" r="4.6" fill="#b48a3c"/>
-  <circle cx="16" cy="14.5" r="2" fill="#f8f6f0"/>
-  <path d="M12.5 30v-7.2h7V30z" fill="#f8f6f0"/>
+  <defs><linearGradient id="hb-g" x1="10" y1="4" x2="29" y2="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c8963f"/><stop offset="1" stop-color="#9e3f2c"/></linearGradient></defs>
+  <path d="M3 30V3.5A1.5 1.5 0 0 1 4.5 2h4A1.5 1.5 0 0 1 10 3.5V30z" fill="#2d4852"/>
+  <path d="M10 11.4l8.2-6.9a1.5 1.5 0 0 1 1.9 0l8.4 7.1a1.5 1.5 0 0 1 .5 1.1V30h-7V16.4l-2.85-2.4L10 20.4z" fill="url(#hb-g)"/>
+  <circle cx="16.8" cy="25.4" r="2.5" fill="#c8963f"/>
 </svg>

@@ -37,30 +37,40 @@
     "menu": "Menu",
     "language": "Language",
     "switchTo": "Nederlands",
-    "switchToShort": "NL"
+    "switchToShort": "NL",
+    "close": "Close",
+    "loading": "Loading Huurbaken",
+    "homeShort": "Home",
+    "main": "Main navigation"
   },
   "hero": {
     "title": "Sell your rented property. Your tenants simply stay.",
     "lead": "Huurbaken buys rented apartments and buildings in Germany directly from their owners. No forcing a vacancy, no viewings at your tenants' doors, no broker between you and the buyer.",
     "secondary": "How it works",
-    "panel": {
-      "label": "How many homes are in the building?",
-      "decrease": "One home fewer",
-      "increase": "One home more",
-      "one": "1 home",
-      "many": "{n} homes",
-      "max": "{n} or more homes",
-      "aria": "Doorbell panel with {n} bells",
-      "cta": "Continue to your inquiry",
-      "caption": "One bell per home, like the panel beside the front door of every German apartment building.",
-      "names": ["Becker", "Yılmaz", "Schröder", "Nowak", "Hoffmann", "Krause", "Lange", "Petrović", "Vogel", "Kaya", "Brandt", "Richter", "Wolff", "Kowalski", "Sommer", "Haas", "Arslan", "Frank", "Berger", "Lorenz"]
-    }
+    "scroll": "Scroll",
+    "card": "Free and without obligation",
+    "points": [
+      "No broker in between",
+      "Your tenants stay in their homes",
+      "A written offer, without obligation"
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Rented property across Germany",
+    "caption": "Apartments, whole rental buildings and portfolios: we buy them with the tenants in place."
   },
   "intro": {
     "title": "What Huurbaken does",
     "body": "We buy rented homes and residential buildings in Germany, together with their existing leases. You sell directly to us, without a broker and without your tenants having to leave.",
     "audienceTitle": "Who it's for",
-    "audience": ["Private landlords", "Owners of a single let apartment", "Owners of a whole rental building", "Heirs", "Investors who want to exit"]
+    "audience": [
+      "Private landlords",
+      "Owners of a single let apartment",
+      "Owners of a whole rental building",
+      "Heirs",
+      "Investors who want to exit"
+    ],
+    "statement": "We buy rented homes {canal} and whole residential buildings across Germany, {facade} leases and all. You sell directly to us, with no broker in between, {door} and your tenants simply stay."
   },
   "types": {
     "title": "What we buy",
@@ -91,7 +101,36 @@
         "title": "Other residential income property",
         "text": "Anything else that is let as a place to live. Tell us what you have."
       }
-    }
+    },
+    "start": "request an offer for this type",
+    "front": "Let property, in every shape.",
+    "hint": "Scroll to open",
+    "groups": [
+      {
+        "title": "One home",
+        "text": "A single let apartment, including one you inherited.",
+        "keys": [
+          "apartment",
+          "inherited"
+        ]
+      },
+      {
+        "title": "A whole building",
+        "text": "Multi-family buildings, also when the roof, the pipes or the facade need work.",
+        "keys": [
+          "multifamily",
+          "renovation"
+        ]
+      },
+      {
+        "title": "Several at once",
+        "text": "Portfolios across cities, and any other residential property that is let.",
+        "keys": [
+          "portfolio",
+          "other"
+        ]
+      }
+    ]
   },
   "problem": {
     "title": "Why rented property is hard to sell",
@@ -99,24 +138,49 @@
     "items": [
       {
         "title": "Buyers want vacant possession",
-        "text": "Many buyers want to move in themselves. A home with a tenant attracts fewer buyers and often sells for less."
+        "text": "Many buyers want to move in themselves. A home with a tenant attracts fewer buyers and often sells for less.",
+        "tags": [
+          "Fewer buyers",
+          "Lower price",
+          "Owner-occupiers",
+          "Vacancy first"
+        ]
       },
       {
         "title": "Viewings wear on your tenants",
-        "text": "Letting strangers in, again and again. It strains the relationship you have built with your tenants."
+        "text": "Letting strangers in, again and again. It strains the relationship you have built with your tenants.",
+        "tags": [
+          "Strangers at the door",
+          "Viewing after viewing",
+          "Strained relationship",
+          "Lost privacy"
+        ]
       },
       {
         "title": "There's a broker in between",
-        "text": "Commission, waiting, and a broker who is mostly used to selling empty homes."
+        "text": "Commission, waiting, and a broker who is mostly used to selling empty homes.",
+        "tags": [
+          "Commission",
+          "Waiting",
+          "A middleman",
+          "Used to empty homes"
+        ]
       },
       {
         "title": "You don't know where you stand",
-        "text": "Months between the first viewing and the notary, and a buyer can pull out until the very last moment."
+        "text": "Months between the first viewing and the notary, and a buyer can pull out until the very last moment.",
+        "tags": [
+          "Months of doubt",
+          "Buyer can pull out",
+          "No fixed date",
+          "Last-minute surprises"
+        ]
       }
     ]
   },
   "approach": {
     "title": "How Huurbaken handles it",
+    "lead": "Four promises that shape every purchase.",
     "items": [
       {
         "title": "We buy with the tenants in place",
@@ -138,22 +202,29 @@
   },
   "process": {
     "title": "In four steps",
+    "lead": "From the first form to the notary. You decide at every step whether to continue.",
+    "stepLabel": "Step",
+    "start": "Start with step 1",
     "steps": [
       {
         "title": "You tell us about the property",
-        "text": "Through the form, in a few minutes."
+        "text": "Through the form, in a few minutes.",
+        "actor": "You"
       },
       {
         "title": "We review it",
-        "text": "We look at your details and get in touch."
+        "text": "We look at your details and get in touch.",
+        "actor": "Huurbaken"
       },
       {
         "title": "Possibly an offer",
-        "text": "If the property suits us, you receive a written offer without obligation."
+        "text": "If the property suits us, you receive a written offer without obligation.",
+        "actor": "Huurbaken"
       },
       {
         "title": "Notary",
-        "text": "Only if you and we both agree is the sale recorded by a notary."
+        "text": "Only if you and we both agree is the sale recorded by a notary.",
+        "actor": "You, us and the notary"
       }
     ],
     "more": "More about how it works"
@@ -181,6 +252,48 @@
       {
         "title": "Notary, only if both parties agree",
         "text": "Only when you and we agree is the sale recorded by a German notary, as the law requires. The leases pass to the buyer."
+      }
+    ]
+  },
+  "testimonials": {
+    "placeholder": true,
+    "title": "Don't take our word for it",
+    "lead": "Owners who sold with their tenants still in place.",
+    "items": [
+      {
+        "quote": "My tenant has lived there for eleven years. Selling without asking her to leave mattered more to me than the last euro.",
+        "name": "Client name",
+        "role": "Sold an apartment"
+      },
+      {
+        "quote": "One contact from the first call to the notary. No broker, no surprises.",
+        "name": "Client name",
+        "role": "Sold a rental building"
+      },
+      {
+        "quote": "I inherited a rented flat from abroad. They explained every step in plain language.",
+        "name": "Client name",
+        "role": "Sold an inherited apartment"
+      },
+      {
+        "quote": "No viewings at my tenants' door. They only came by once, by appointment.",
+        "name": "Client name",
+        "role": "Sold a multi-family house"
+      },
+      {
+        "quote": "The offer came in writing and explained what it was based on. That made the decision easy.",
+        "name": "Client name",
+        "role": "Sold a portfolio"
+      },
+      {
+        "quote": "I was told honestly when they could not make an offer on one of my units.",
+        "name": "Client name",
+        "role": "Sold two apartments"
+      },
+      {
+        "quote": "The tenants barely noticed anything changed, apart from the name on the rent statement.",
+        "name": "Client name",
+        "role": "Sold an apartment"
       }
     ]
   },
@@ -266,10 +379,16 @@
   },
   "request": {
     "title": "Request an offer",
-    "lead": "Three short steps. Then we get in touch with you personally. Free and without obligation."
+    "lead": "Three short steps. Then we get in touch with you personally. Free and without obligation.",
+    "nextTitle": "What happens next",
+    "here": "You are here"
   },
   "form": {
-    "steps": ["Property", "Situation", "Contact"],
+    "steps": [
+      "Property",
+      "Situation",
+      "Contact"
+    ],
     "stepOf": "Step {current} of {total}",
     "back": "Back",
     "next": "Next",
@@ -354,31 +473,46 @@
     "sections": [
       {
         "title": "Who is responsible",
-        "body": ["Huurbaken, [Legal form to follow], [Address to follow]. Privacy contact: [Email address to follow]."]
+        "body": [
+          "Huurbaken, [Legal form to follow], [Address to follow]. Privacy contact: [Email address to follow]."
+        ]
       },
       {
         "title": "What we collect",
-        "body": ["Through the inquiry form: your name, email address, optionally your phone number, how you'd like to be contacted, and the details about the property and your situation that you enter yourself.", "Our hosting provider also processes technical data such as your IP address in order to deliver and secure the website."]
+        "body": [
+          "Through the inquiry form: your name, email address, optionally your phone number, how you'd like to be contacted, and the details about the property and your situation that you enter yourself.",
+          "Our hosting provider also processes technical data such as your IP address in order to deliver and secure the website."
+        ]
       },
       {
         "title": "Why",
-        "body": ["To review your inquiry and get in touch with you. The legal basis is your consent and taking steps at your request before entering into a contract (Article 6(1)(a) and (b) GDPR)."]
+        "body": [
+          "To review your inquiry and get in touch with you. The legal basis is your consent and taking steps at your request before entering into a contract (Article 6(1)(a) and (b) GDPR)."
+        ]
       },
       {
         "title": "How long we keep it",
-        "body": ["If no sale follows, we delete your data no later than twelve months after our last contact. If a sale does follow, we keep it for as long as statutory retention obligations require."]
+        "body": [
+          "If no sale follows, we delete your data no later than twelve months after our last contact. If a sale does follow, we keep it for as long as statutory retention obligations require."
+        ]
       },
       {
         "title": "Who sees it",
-        "body": ["Only the people at Huurbaken who handle your inquiry. We use Resend to send email, and the website is hosted by Vercel. Both process data on our behalf. We do not sell your data."]
+        "body": [
+          "Only the people at Huurbaken who handle your inquiry. We use Resend to send email, and the website is hosted by Vercel. Both process data on our behalf. We do not sell your data."
+        ]
       },
       {
         "title": "Cookies and browser storage",
-        "body": ["This website sets no tracking or advertising cookies. While you fill in the form, your browser temporarily stores your entries (sessionStorage) so nothing is lost when you go back a step. That data disappears when you close the tab or send the inquiry."]
+        "body": [
+          "This website sets no tracking or advertising cookies. While you fill in the form, your browser temporarily stores your entries (sessionStorage) so nothing is lost when you go back a step. That data disappears when you close the tab or send the inquiry."
+        ]
       },
       {
         "title": "Your rights",
-        "body": ["You can ask us to see, correct or delete your data, and you can withdraw your consent at any time. You can also lodge a complaint with a data protection supervisory authority."]
+        "body": [
+          "You can ask us to see, correct or delete your data, and you can withdraw your consent at any time. You can also lodge a complaint with a data protection supervisory authority."
+        ]
       }
     ]
   },
@@ -396,5 +530,9 @@
     "title": "This page doesn't exist",
     "body": "The link may be outdated or contain a typo.",
     "link": "Go to the homepage"
+  },
+  "imageAlt": {
+    "howItWorks": "Stairwell in an old rental building",
+    "about": "Large apartment building against a blue sky"
   }
 }
