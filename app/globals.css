@@ -1,26 +1,254 @@
 @import "tailwindcss";
+@import "@fontsource/newsreader/400.css";
+@import "@fontsource/newsreader/500.css";
+@import "@fontsource/newsreader/400-italic.css";
+@import "@fontsource/public-sans/400.css";
+@import "@fontsource/public-sans/600.css";
+@import "@fontsource/public-sans/700.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Huurbaken tokens — taken from a German stairwell:
+ * plaster walls, enamel nameplates, the oil-painted dado (Ölsockel),
+ * linoleum treads, brass bell plates and the ink of a typed name.
+ */
+@theme {
+  --color-putz: #ece8df;
+  --color-emaille: #f8f6f0;
+  --color-tinte: #1c2326;
+  --color-sockel: #2d4852;
+  --color-linoleum: #9e3f2c;
+  --color-messing: #b48a3c;
+
+  --color-tinte-soft: #4a5357;
+  --color-rule: #cfc9bd;
+
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-plate: "Courier New", ui-monospace, "Cascadia Mono", monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 1rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-putz);
+  color: var(--color-tinte);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-linoleum);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-messing);
+  color: var(--color-tinte);
+}
+
+.measure {
+  max-width: 66ch;
+}
+
+.shell {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .shell {
+    padding-inline: 2rem;
+  }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color 150ms,
+    color 150ms,
+    border-color 150ms;
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--color-linoleum);
+  color: var(--color-emaille);
+}
+.btn-primary:hover {
+  background: #84321f;
+}
+.btn-quiet {
+  border: 1px solid currentColor;
+  color: inherit;
+}
+.btn-quiet:hover {
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.link:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* The stairwell wall behind the hero: plaster above, oil-painted dado below. */
+.wall {
+  background:
+    linear-gradient(
+      to bottom,
+      transparent calc(100% - var(--dado, 38%)),
+      var(--color-linoleum) calc(100% - var(--dado, 38%)),
+      var(--color-linoleum) calc(100% - var(--dado, 38%) + 4px),
+      var(--color-sockel) calc(100% - var(--dado, 38%) + 4px)
+    ),
+    var(--color-putz);
+}
+
+/* Klingeltableau */
+.plate {
+  position: relative;
+  border-radius: 6px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.05) 0 1px,
+      rgb(0 0 0 / 0.04) 1px 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(160deg, #d8b871 0%, #b48a3c 38%, #a17a32 62%, #c9a65c 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    inset 0 -1px 0 rgb(0 0 0 / 0.25),
+    0 1px 0 rgb(0 0 0 / 0.15),
+    0 18px 40px -18px rgb(10 20 25 / 0.55);
+}
+.screw {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background:
+    linear-gradient(45deg, transparent 44%, rgb(60 40 10 / 0.6) 44% 56%, transparent 56%),
+    radial-gradient(circle at 35% 35%, #f0dca8, #9c7630 70%);
+  box-shadow: 0 1px 1px rgb(0 0 0 / 0.35);
+}
+.grille {
+  background-image: radial-gradient(circle, rgb(45 30 5 / 0.75) 1.6px, transparent 2px);
+  background-size: 9px 9px;
+  border-radius: 4px;
+}
+.nameplate {
+  background: linear-gradient(#fbfaf5, #efece2);
+  border-radius: 2px;
+  box-shadow:
+    inset 0 1px 2px rgb(0 0 0 / 0.28),
+    0 1px 0 rgb(255 255 255 / 0.4);
+  font-family: var(--font-plate);
+  color: var(--color-tinte);
+}
+.bell {
+  position: relative;
+  flex: none;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 120%, #7a5a22, #a07a33 60%, #6e5020);
+  box-shadow:
+    inset 0 1px 1px rgb(0 0 0 / 0.5),
+    0 1px 0 rgb(255 255 255 / 0.45);
+}
+.bell::after {
+  content: "";
+  position: absolute;
+  inset: 22%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 30%, #f6e6bb, #c8a14f 55%, #8d6a29);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.45);
+}
+
+@keyframes plate-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scaleY(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.plate-row {
+  animation: plate-in 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  transform-origin: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* FAQ disclosure marker */
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary .mark::before,
+.faq summary .mark::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform 180ms;
+}
+.faq summary .mark::after {
+  transform: rotate(90deg);
+}
+.faq details[open] summary .mark::after {
+  transform: rotate(0deg);
 }
