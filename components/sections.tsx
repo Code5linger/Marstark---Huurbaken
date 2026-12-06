@@ -11,7 +11,7 @@ const BGB_566_TEXT =
 export function Hero({ locale }: { locale: Locale }) {
   const t = getDictionary(locale).hero;
   return (
-    <section className="wall [--dado:46%] lg:[--dado:34%]">
+    <section className="wall [--dado:46%] lg:[--dado:30%]">
       <div className="shell grid items-center gap-10 pb-10 pt-12 sm:pt-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:pb-20 lg:pt-20">
         <div className="max-w-[38rem] lg:self-start lg:pt-6">
           <h1 className="text-[2.35rem] sm:text-5xl lg:text-[3.6rem]">{t.title}</h1>

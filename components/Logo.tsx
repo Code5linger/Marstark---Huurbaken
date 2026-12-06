@@ -19,7 +19,7 @@ export function Logo({ className }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className ?? ""}`}>
       <LogoMark className="h-8 w-8" />
-      <span className="font-serif text-[1.6rem] leading-none font-medium tracking-[-0.015em]">huurbaken</span>
+      <span className="font-serif text-[1.4rem] sm:text-[1.6rem] leading-none font-medium tracking-[-0.015em]">huurbaken</span>
     </span>
   );
 }

@@ -32,7 +32,7 @@ export function DoorbellPanel({ t, requestHref }: { t: PanelText; requestHref: s
   const rows = Array.from({ length: units }, (_, i) => i);
 
   return (
-    <div className="w-full max-w-[22rem]">
+    <div className="w-full max-w-[23rem]">
       {/* The physical panel. Purely visual; the controls below drive it. */}
       <div role="img" aria-label={format(t.aria, { n: units })} className="plate px-5 pb-6 pt-5 sm:px-6">
         <span className="screw left-2.5 top-2.5" />

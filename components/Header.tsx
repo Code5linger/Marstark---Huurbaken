@@ -16,7 +16,7 @@ export function Header({ locale }: { locale: Locale }) {
         {t.skip}
       </a>
       <div className="shell flex h-18 items-center justify-between gap-4">
-        <Link href={href(locale, "home")} aria-label={t.home} className="shrink-0">
+        <Link href={href(locale, "home")} aria-label={t.home} className="min-w-0 shrink">
           <Logo />
         </Link>
 
@@ -28,7 +28,7 @@ export function Header({ locale }: { locale: Locale }) {
           ))}
         </nav>
 
-        <div className="flex items-center gap-4 sm:gap-5">
+        <div className="flex items-center gap-3 sm:gap-5">
           <LanguageSwitch locale={locale} label={t.switchTo} short={t.switchToShort} groupLabel={t.language} />
           <Link href={href(locale, "request")} className="btn btn-primary hidden min-h-11 px-4 py-2 sm:inline-flex">
             {t.cta}
@@ -40,7 +40,7 @@ export function Header({ locale }: { locale: Locale }) {
                 <span className="h-[1.5px] bg-current" />
                 <span className="h-[1.5px] bg-current" />
               </span>
-              {t.menu}
+              <span className="sr-only sm:not-sr-only">{t.menu}</span>
             </summary>
             <nav aria-label="Mobile" className="absolute right-0 top-full mt-2 w-64 border border-rule bg-emaille p-2 shadow-[0_12px_30px_-12px_rgb(0_0_0/0.35)]">
               {links.map((l) => (
