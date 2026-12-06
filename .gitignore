@@ -42,3 +42,7 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# raw source media (re-encoded copies live in public/media)
+/*.mp4
+/*.webp

@@ -15,7 +15,7 @@ The palette is taken from the same stairwell: plaster walls, enamel, the oil-pai
 | `favicon.svg` | Heavier version of the mark that still reads at 16 px; the stem turns enamel in dark browser themes. |
 | `favicon.ico` | 16, 32 and 48 px PNG-in-ICO. |
 
-**Lockup.** The wordmark is scaled so the ascender of its "h" runs exactly from the top of the stem to the baseline; mark and wordmark share one top and one baseline. On the site both are drawn as a single SVG (`components/Logo.tsx`), so they cannot drift apart. The gable runs from Messing (`#C8963F`) to Linoleum; on dark backgrounds only the stem and wordmark turn Emaille.
+**Lockup.** The wordmark is scaled so the ascender of its "h" runs exactly from the top of the stem to the baseline; mark and wordmark share one top and one baseline. On the site both are drawn as a single SVG (`components/Logo.tsx`), so they cannot drift apart. The gable runs from Messing Licht (`#C8963F`) to Linoleum; on dark backgrounds only the stem and wordmark turn Emaille.
 
 ## Colour
 
@@ -26,7 +26,8 @@ The palette is taken from the same stairwell: plaster walls, enamel, the oil-pai
 | Tinte (ink) | `#1C2326` | Body text, footer |
 | Sockel (stairwell dado) | `#2D4852` | Dark bands, mark, focus of the brand |
 | Linoleum | `#9E3F2C` | Primary buttons, step numbers, errors. One per view where possible. |
-| Messing (brass) | `#B48A3C` | The beacon, the loader line, thin accent rules. Decorative only, never for body text. |
+| Messing (brass) | `#B48A3C` | The loader line and thin accent rules on the site. Decorative only, never for body text. |
+| Messing Licht (light brass) | `#C8963F` | The beacon dot and the top of the gable gradient in the logo and favicon. |
 
 Contrast: Emaille text on Linoleum is about 6.5:1; Tinte on Putz is above 14:1.
 

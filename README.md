@@ -2,7 +2,7 @@
 
 Lead-generation website for Huurbaken, a (fictional) German company that buys rented homes and buildings directly from their owners, with the tenants staying in place.
 
-**Live:** https://huurbaken-red.vercel.app (Dutch at `/nl`, English at `/en`)
+**Live:** https://marstark-huurbaken.vercel.app (Dutch at `/nl`, English at `/en`)
 
 ## Design concept
 
