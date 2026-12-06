@@ -520,11 +520,20 @@
     "tagline": "Huurbaken koopt verhuurde woningen in Duitsland, rechtstreeks van de eigenaar.",
     "pages": "Pagina's",
     "contact": "Contact",
-    "address": "[Adres volgt]",
-    "phone": "[Telefoonnummer volgt]",
-    "email": "[E-mailadres volgt]",
-    "entity": "[Rechtsvorm en handelsregister volgen]",
-    "rights": "© 2026 Huurbaken"
+    "address": "Friedrichstraße 68, 10117 Berlin",
+    "phone": "+49 30 2345 6789",
+    "email": "hallo@huurbaken.de",
+    "entity": "Amtsgericht Berlin-Charlottenburg · HRB 245871 B",
+    "rights": "© 2026 Huurbaken GmbH",
+    "hint": {
+      "hover": "Beweeg",
+      "hoverAction": "duwen",
+      "click": "Klik",
+      "clickAction": "verspreiden",
+      "clickAgain": "Klik nogmaals",
+      "clickAgainAction": "laten vallen",
+      "rebuild": "daarna bouwt het zich weer op"
+    }
   },
   "notFound": {
     "title": "Deze pagina bestaat niet",

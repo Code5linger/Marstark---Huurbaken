@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getDictionary, href, type Locale } from "@/lib/i18n";
-import { Logo } from "./Logo";
+import { IconWordmark } from "./IconWordmark";
 
 export function Footer({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale);
@@ -15,11 +15,17 @@ export function Footer({ locale }: { locale: Locale }) {
   ];
   return (
     <footer data-dark data-cta-zone className="bg-tinte text-emaille/85">
-      <div className="shell grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
-        <div className="max-w-sm">
-          <Logo light className="h-8" title="Huurbaken" />
-          <p className="mt-4 text-[0.95rem]">{t.tagline}</p>
-        </div>
+      <div className="shell pt-10 sm:pt-14">
+        <IconWordmark label="Huurbaken" />
+        <p aria-hidden="true" className="flex flex-wrap gap-x-5 gap-y-1 pt-2.5 text-sm text-emaille/55">
+          <span><b className="font-semibold text-emaille">{t.hint.hover}</b> {t.hint.hoverAction}</span>
+          <span><b className="font-semibold text-emaille">{t.hint.click}</b> {t.hint.clickAction}</span>
+          <span><b className="font-semibold text-emaille">{t.hint.clickAgain}</b> {t.hint.clickAgainAction}</span>
+          <span>{t.hint.rebuild}</span>
+        </p>
+      </div>
+      <div className="shell grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+        <p className="max-w-[32ch] font-serif text-[1.375rem] leading-snug text-emaille">{t.tagline}</p>
         <div>
           <h2 className="font-sans text-sm font-semibold text-emaille">{t.pages}</h2>
           <ul className="mt-2 text-[0.95rem]">

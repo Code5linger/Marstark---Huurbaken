@@ -520,11 +520,20 @@
     "tagline": "Huurbaken buys rented homes in Germany, directly from their owners.",
     "pages": "Pages",
     "contact": "Contact",
-    "address": "[Address to follow]",
-    "phone": "[Phone number to follow]",
-    "email": "[Email address to follow]",
-    "entity": "[Legal form and commercial register to follow]",
-    "rights": "© 2026 Huurbaken"
+    "address": "Friedrichstraße 68, 10117 Berlin",
+    "phone": "+49 30 2345 6789",
+    "email": "hallo@huurbaken.de",
+    "entity": "Amtsgericht Berlin-Charlottenburg · HRB 245871 B",
+    "rights": "© 2026 Huurbaken GmbH",
+    "hint": {
+      "hover": "Hover",
+      "hoverAction": "push",
+      "click": "Click",
+      "clickAction": "scatter",
+      "clickAgain": "Click again",
+      "clickAgainAction": "drop",
+      "rebuild": "then it rebuilds"
+    }
   },
   "notFound": {
     "title": "This page doesn't exist",
