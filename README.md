@@ -89,7 +89,7 @@ Copy the variables above into `.env.local` to test email delivery.
 
 - A palette rooted in the subject (a German stairwell) instead of a generic "premium real estate" look; no forest green, ivory or brass-on-everything.
 - No highlighted words or icon grids. Numbers only appear on real sequences (the process steps, the approach cards and the menu).
-- Photos are CC0 and the hero video is a supplied clip (see [`public/media/CREDITS.md`](public/media/CREDITS.md)); no other company's imagery, copy or branding.
+- Photos are CC0 (Unsplash via Wikimedia Commons) and the hero video is free stock from Pexels under the Pexels License (see [`public/media/CREDITS.md`](public/media/CREDITS.md)); no other company's imagery, copy or branding.
 - No invented proof: no prices, volumes, ratings, addresses or legal entity, and the testimonial section stays out of production builds until it holds real, consented quotes. Unknown details are visible placeholders.
 - The trust argument is the actual law (§ 566 BGB, quoted in German and linked to the official text) with a clear disclaimer.
 - Dutch copy written in the formal *u* form with consistent terms (*verhuurde woning, huurders, eigenaar, bod*).
