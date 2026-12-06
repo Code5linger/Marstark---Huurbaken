@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "home": {
+      "title": "Huurbaken – sell your rented property, your tenants stay",
+      "description": "Huurbaken buys rented apartments and buildings in Germany directly from their owners. Your tenants stay in their homes. No broker, no forced vacancy."
+    },
+    "howItWorks": {
+      "title": "How it works – Huurbaken",
+      "description": "From inquiry to notary in five steps. At every step you decide whether to continue."
+    },
+    "propertyTypes": {
+      "title": "What we buy – Huurbaken",
+      "description": "Rented apartments, multi-family buildings, portfolios, inherited property and buildings that need work, anywhere in Germany."
+    },
+    "about": {
+      "title": "About – Huurbaken",
+      "description": "How Huurbaken works: directly, with respect for tenants, and without promises we can't keep."
+    },
+    "request": {
+      "title": "Request an offer – Huurbaken",
+      "description": "Tell us about your rented property in three short steps. Free and without obligation."
+    },
+    "privacy": {
+      "title": "Privacy policy – Huurbaken",
+      "description": "What data Huurbaken collects, why, how long we keep it and who sees it."
+    }
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Huurbaken, go to the homepage",
+    "howItWorks": "How it works",
+    "propertyTypes": "What we buy",
+    "about": "About",
+    "privacy": "Privacy",
+    "cta": "Request an offer",
+    "menu": "Menu",
+    "language": "Language",
+    "switchTo": "Nederlands",
+    "switchToShort": "NL"
+  },
+  "hero": {
+    "title": "Sell your rented property. Your tenants simply stay.",
+    "lead": "Huurbaken buys rented apartments and buildings in Germany directly from their owners. No forcing a vacancy, no viewings at your tenants' doors, no broker between you and the buyer.",
+    "secondary": "How it works",
+    "panel": {
+      "label": "How many homes are in the building?",
+      "decrease": "One home fewer",
+      "increase": "One home more",
+      "one": "1 home",
+      "many": "{n} homes",
+      "max": "{n} or more homes",
+      "aria": "Doorbell panel with {n} bells",
+      "cta": "Continue to your inquiry",
+      "caption": "One bell per home, like the panel beside the front door of every German apartment building.",
+      "names": ["Becker", "Yılmaz", "Schröder", "Nowak", "Hoffmann", "Krause", "Lange", "Petrović", "Vogel", "Kaya", "Brandt", "Richter", "Wolff", "Kowalski", "Sommer", "Haas", "Arslan", "Frank", "Berger", "Lorenz"]
+    }
+  },
+  "intro": {
+    "title": "What Huurbaken does",
+    "body": "We buy rented homes and residential buildings in Germany, together with their existing leases. You sell directly to us, without a broker and without your tenants having to leave.",
+    "audienceTitle": "Who it's for",
+    "audience": ["Private landlords", "Owners of a single let apartment", "Owners of a whole rental building", "Heirs", "Investors who want to exit"]
+  },
+  "types": {
+    "title": "What we buy",
+    "lead": "Residential property in Germany that is let, fully or partly. Not sure whether yours fits? Send an inquiry anyway; we'll give you a straight answer.",
+    "more": "All property types",
+    "items": {
+      "apartment": {
+        "title": "Let apartment",
+        "text": "A single home in a larger building, with a tenancy in place."
+      },
+      "multifamily": {
+        "title": "Multi-family building",
+        "text": "A whole building with several rented homes, possibly with a shop or practice on the ground floor."
+      },
+      "portfolio": {
+        "title": "Portfolio",
+        "text": "Several homes or buildings, including ones spread across different cities."
+      },
+      "inherited": {
+        "title": "Inherited property",
+        "text": "A rented home you inherited, on your own or together with other heirs."
+      },
+      "renovation": {
+        "title": "Building that needs work",
+        "text": "Even if the roof, the pipes or the facade need attention."
+      },
+      "other": {
+        "title": "Other residential income property",
+        "text": "Anything else that is let as a place to live. Tell us what you have."
+      }
+    }
+  },
+  "problem": {
+    "title": "Why rented property is hard to sell",
+    "lead": "Most buyers are looking for an empty home. If you sell while tenants live there, you run into the same problems.",
+    "items": [
+      {
+        "title": "Buyers want vacant possession",
+        "text": "Many buyers want to move in themselves. A home with a tenant attracts fewer buyers and often sells for less."
+      },
+      {
+        "title": "Viewings wear on your tenants",
+        "text": "Letting strangers in, again and again. It strains the relationship you have built with your tenants."
+      },
+      {
+        "title": "There's a broker in between",
+        "text": "Commission, waiting, and a broker who is mostly used to selling empty homes."
+      },
+      {
+        "title": "You don't know where you stand",
+        "text": "Months between the first viewing and the notary, and a buyer can pull out until the very last moment."
+      }
+    ]
+  },
+  "approach": {
+    "title": "How Huurbaken handles it",
+    "items": [
+      {
+        "title": "We buy with the tenants in place",
+        "text": "An existing lease is our starting point, not an obstacle."
+      },
+      {
+        "title": "One point of contact",
+        "text": "You deal directly with the party that buys. There is no broker in between."
+      },
+      {
+        "title": "As little disruption for tenants as possible",
+        "text": "We start with your details and documents. We only arrange a viewing when it is really needed, and always by agreement."
+      },
+      {
+        "title": "Clarity before you decide",
+        "text": "After our review you'll hear whether we can make an offer and what it is based on. You are not committed to anything."
+      }
+    ]
+  },
+  "process": {
+    "title": "In four steps",
+    "steps": [
+      {
+        "title": "You tell us about the property",
+        "text": "Through the form, in a few minutes."
+      },
+      {
+        "title": "We review it",
+        "text": "We look at your details and get in touch."
+      },
+      {
+        "title": "Possibly an offer",
+        "text": "If the property suits us, you receive a written offer without obligation."
+      },
+      {
+        "title": "Notary",
+        "text": "Only if you and we both agree is the sale recorded by a notary."
+      }
+    ],
+    "more": "More about how it works"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "lead": "From the first inquiry to the notary. Nothing moves to the next step unless you want it to. How long it takes depends on the property and the documents available; we don't promise a fixed timeline.",
+    "steps": [
+      {
+        "title": "Inquiry",
+        "text": "You fill in the form: what kind of property it is, where it is, how many homes it has and how it is let. It takes a few minutes."
+      },
+      {
+        "title": "Review",
+        "text": "We look at your details. If the property isn't something we buy, we'll tell you so honestly."
+      },
+      {
+        "title": "Conversation and assessment",
+        "text": "We call or email you, ask questions and, where needed, request documents such as leases or a rent roll. A viewing only follows if it's necessary, arranged with you and your tenants."
+      },
+      {
+        "title": "Possibly an offer",
+        "text": "If we arrive at an offer, you receive it in writing, with an explanation of what it is based on. Take your time to have it checked. There is no obligation."
+      },
+      {
+        "title": "Notary, only if both parties agree",
+        "text": "Only when you and we agree is the sale recorded by a German notary, as the law requires. The leases pass to the buyer."
+      }
+    ]
+  },
+  "tenants": {
+    "title": "Your tenants stay",
+    "lead": "In Germany, a sale does not break a lease.",
+    "body": [
+      "This is set out in Section 566 of the German Civil Code (BGB). When rented residential space is sold and transferred to the buyer, the buyer generally steps into the landlord's position. The existing leases continue, with the same rent and the same terms.",
+      "For you, that means your tenants don't have to move out before you can sell. For your tenants, it means their lease simply carries on; only the landlord changes.",
+      "It does not mean nothing can ever change after the sale. The ordinary legal rules, for example on notice or rent increases, still apply, as they do to every landlord."
+    ],
+    "quoteLabel": "Section 566(1) BGB, original German text",
+    "link": "Read Section 566 BGB on gesetze-im-internet.de",
+    "disclaimer": "General information, not legal advice. For your own situation, please consult a lawyer or notary."
+  },
+  "faq": {
+    "title": "Questions owners ask",
+    "items": [
+      {
+        "q": "Do my tenants have to move out if I sell to Huurbaken?",
+        "a": "No. We buy with the tenants in place. Under Section 566 BGB, we as the buyer take over the existing leases on the same terms."
+      },
+      {
+        "q": "Does an inquiry cost me anything?",
+        "a": "No. The inquiry and our review are free and without obligation. You are not committed to anything until you sign at the notary."
+      },
+      {
+        "q": "Do I need to tell my tenants beforehand?",
+        "a": "Not for the inquiry. If it comes to a sale, we agree together on when and how the tenants are informed about their new landlord."
+      },
+      {
+        "q": "Which documents do you need?",
+        "a": "For the first review, the details from the form are enough. Later we usually ask for the leases, a rent roll, a land register extract (Grundbuchauszug) and, for an apartment, the owners' association documents such as the declaration of division (Teilungserklärung) and recent service charge statements."
+      },
+      {
+        "q": "How soon will I know whether you'll make an offer?",
+        "a": "That depends on the property and on which documents already exist. We don't promise a fixed timeline. After the first review we will tell you whether we want to go further and what else we need from you."
+      },
+      {
+        "q": "Do you also buy property that needs work?",
+        "a": "Yes. Overdue maintenance is no reason for us to walk away. It does affect the amount of any offer, and we'll explain how."
+      },
+      {
+        "q": "I inherited the property together with others. Can I still send an inquiry?",
+        "a": "Yes, you can send the inquiry now. For a sale, all owners eventually have to agree. We'll discuss with you how that works in your case."
+      },
+      {
+        "q": "I don't live in Germany. Can I still sell to you?",
+        "a": "Yes. The property has to be in Germany; where you live doesn't matter. The notary and documents are German, but we explain every step in English or Dutch."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Tell us about your property",
+    "body": "A few questions about the property and your situation. Then we get in touch with you personally.",
+    "button": "Request an offer"
+  },
+  "about": {
+    "title": "About Huurbaken",
+    "lead": "We buy rented homes as they are: occupied, with leases running. Here is what we hold ourselves to.",
+    "principles": [
+      {
+        "title": "Tenants are not a problem",
+        "text": "A running lease is the normal case for us. We don't buy on the assumption that tenants will leave."
+      },
+      {
+        "title": "Direct",
+        "text": "You deal with the party that buys. There is no broker in between and no commission to pay."
+      },
+      {
+        "title": "Honest about what we don't know yet",
+        "text": "We don't name prices or timelines before we know the property. An offer is only an offer once it is in writing."
+      },
+      {
+        "title": "You decide",
+        "text": "Until the notary, you can stop at any point, at no cost."
+      }
+    ],
+    "name": "About the name",
+    "nameText": "Huur is Dutch for rent. A baken is a beacon that shows ships a safe way in. Together they stand for what we want to offer owners: a clear course when selling a rented home.",
+    "company": "Company details",
+    "companyText": "[Legal form, address and commercial register number to follow]"
+  },
+  "request": {
+    "title": "Request an offer",
+    "lead": "Three short steps. Then we get in touch with you personally. Free and without obligation."
+  },
+  "form": {
+    "steps": ["Property", "Situation", "Contact"],
+    "stepOf": "Step {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Send inquiry",
+    "submitting": "Sending…",
+    "optional": "optional",
+    "choose": "Choose a type",
+    "yes": "Yes",
+    "no": "No",
+    "fields": {
+      "propertyType": "Property type",
+      "location": "City or postcode",
+      "locationHint": "The property has to be in Germany.",
+      "units": "Number of homes",
+      "area": "Living area in m², approximately",
+      "occupancy": "Occupancy",
+      "occupancyOptions": {
+        "full": "Fully let",
+        "partial": "Partly let",
+        "vacant": "Vacant"
+      },
+      "ownerRole": "Are you the owner?",
+      "ownerRoleOptions": {
+        "owner": "Yes, I am the owner",
+        "coOwner": "I am a co-owner",
+        "representative": "I represent the owner"
+      },
+      "inherited": "Did you inherit the property?",
+      "managed": "Is the property managed by a property manager (Hausverwaltung)?",
+      "notes": "Notes",
+      "notesHint": "For example, anything particular about the property, the tenants or your plans.",
+      "name": "Name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "contactMethod": "How would you like us to contact you?",
+      "contactMethodOptions": {
+        "email": "By email",
+        "phone": "By phone"
+      },
+      "consentBefore": "I agree that Huurbaken may use my details to contact me about this inquiry. More in the ",
+      "consentLink": "privacy policy",
+      "consentAfter": ".",
+      "honeypot": "Leave this field empty"
+    },
+    "errors": {
+      "required": "Please fill in this field.",
+      "choose": "Please make a choice.",
+      "location": "Please enter a city or postcode.",
+      "units": "Please enter a number from 1 to 9999.",
+      "area": "Please enter a number, or leave the field empty.",
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number, or leave the field empty.",
+      "phoneRequired": "Please enter a phone number if you'd like us to call you.",
+      "consent": "We can't send the inquiry without your consent.",
+      "tooLong": "This text is too long.",
+      "summary": "Please check the highlighted fields."
+    },
+    "server": {
+      "title": "Sending failed",
+      "too_fast": "That was very quick. Please wait a few seconds and try again.",
+      "invalid": "One or more fields aren't right. Go back and check your entries.",
+      "rejected": "Your inquiry was not accepted. Please contact us if you think this is a mistake.",
+      "delivery": "Your inquiry could not be sent right now. Your details are still in the form.",
+      "network": "We couldn't reach the server. Please check your internet connection.",
+      "retry": "Try again"
+    },
+    "success": {
+      "title": "Thank you. We've received your inquiry.",
+      "body": "We'll look at your details and contact you the way you chose. You won't receive an automatic offer: first we review the property.",
+      "reference": "Your reference",
+      "referenceHint": "Please quote this number when you contact us.",
+      "demoTitle": "Demonstration: your inquiry was not sent.",
+      "demoBody": "This website is running in demo mode. Your entries were checked but not forwarded, so nobody will contact you.",
+      "again": "New inquiry",
+      "home": "Back to the homepage"
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated 7 December 2026",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "body": ["Huurbaken, [Legal form to follow], [Address to follow]. Privacy contact: [Email address to follow]."]
+      },
+      {
+        "title": "What we collect",
+        "body": ["Through the inquiry form: your name, email address, optionally your phone number, how you'd like to be contacted, and the details about the property and your situation that you enter yourself.", "Our hosting provider also processes technical data such as your IP address in order to deliver and secure the website."]
+      },
+      {
+        "title": "Why",
+        "body": ["To review your inquiry and get in touch with you. The legal basis is your consent and taking steps at your request before entering into a contract (Article 6(1)(a) and (b) GDPR)."]
+      },
+      {
+        "title": "How long we keep it",
+        "body": ["If no sale follows, we delete your data no later than twelve months after our last contact. If a sale does follow, we keep it for as long as statutory retention obligations require."]
+      },
+      {
+        "title": "Who sees it",
+        "body": ["Only the people at Huurbaken who handle your inquiry. We use Resend to send email, and the website is hosted by Vercel. Both process data on our behalf. We do not sell your data."]
+      },
+      {
+        "title": "Cookies and browser storage",
+        "body": ["This website sets no tracking or advertising cookies. While you fill in the form, your browser temporarily stores your entries (sessionStorage) so nothing is lost when you go back a step. That data disappears when you close the tab or send the inquiry."]
+      },
+      {
+        "title": "Your rights",
+        "body": ["You can ask us to see, correct or delete your data, and you can withdraw your consent at any time. You can also lodge a complaint with a data protection supervisory authority."]
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Huurbaken buys rented homes in Germany, directly from their owners.",
+    "pages": "Pages",
+    "contact": "Contact",
+    "address": "[Address to follow]",
+    "phone": "[Phone number to follow]",
+    "email": "[Email address to follow]",
+    "entity": "[Legal form and commercial register to follow]",
+    "rights": "© 2026 Huurbaken"
+  },
+  "notFound": {
+    "title": "This page doesn't exist",
+    "body": "The link may be outdated or contain a typo.",
+    "link": "Go to the homepage"
+  }
+}
