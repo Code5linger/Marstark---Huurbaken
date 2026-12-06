@@ -13,13 +13,18 @@ export function Hero({ locale }: { locale: Locale }) {
   return (
     <section className="wall [--dado:46%] lg:[--dado:30%]">
       <div className="shell grid items-center gap-10 pb-10 pt-12 sm:pt-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:pb-20 lg:pt-20">
-        <div className="max-w-[38rem] lg:self-start lg:pt-6">
+        <div className="flex max-w-[38rem] flex-col lg:self-stretch lg:pt-6">
           <h1 className="text-[2.35rem] sm:text-5xl lg:text-[3.6rem]">{t.title}</h1>
           <p className="measure mt-6 text-lg text-tinte-soft sm:text-[1.2rem]">{t.lead}</p>
           <p className="mt-8">
             <Link href={href(locale, "howItWorks")} className="link font-semibold">
               {t.secondary}
             </Link>
+          </p>
+          <p className="mt-8 hidden max-w-sm border-l-2 border-messing pl-4 text-[0.95rem] text-emaille/85 lg:mt-auto lg:block">
+            <a href="#tenants" className="hover:underline hover:underline-offset-4">
+              {getDictionary(locale).tenants.lead} <span className="whitespace-nowrap">§ 566 BGB</span>
+            </a>
           </p>
         </div>
         <div className="flex justify-center lg:justify-end">
